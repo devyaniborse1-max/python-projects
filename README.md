@@ -1,39 +1,45 @@
-Hi, I’m Devyani Borse 👋
+Customer Churn Analysis and Prediction
 
-B.Sc. Computer Science Student | Aspiring Software Developer
+Project Overview
 
-Welcome to my GitHub profile! I am passionate about programming, software development, and exploring new technologies.
+This Machine Learning project analyzes telecom customer data and predicts customer churn.
 
-💻 Technical Skills
+Dataset
+
+* Telecom Customer Churn Dataset
+* 7043 customer records
+* 21 original columns
+* Target variable: Churn
+
+Technologies Used
 
 * Python
-* PHP
-* MySQL
-* HTML
-* CSS
+* Google Colab
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
 
-🚀 Areas of Interest
+Machine Learning Algorithms
 
-* Artificial Intelligence
-* Machine Learning
-* Software Development
-* Web Development
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+4. Gradient Boosting
 
-📚 Currently Learning
+Project Steps
 
-* Python Programming
-* AI & Machine Learning
-* Data Analysis
-* Problem Solving
+* Data Collection
+* Data Cleaning
+* Data Preprocessing
+* Exploratory Data Analysis
+* Model Training
+* Model Evaluation
+* Churn Prediction
 
-🎯 Career Goal
+Author
 
-To become a skilled Software Developer and build innovative real-world applications.
+Devyani Vikas Borse
 
-🤝 Connect With Me
-
-* GitHub: @devyaniborse1-max
-
-⸻
-
-⭐ Thanks for visiting my GitHub profile!
+B.Sc. Computer Science Student
